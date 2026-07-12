@@ -1,0 +1,24 @@
+<!-- Merge these keys into the app target's Info.plist. -->
+<key>NSLocalNetworkUsageDescription</key>
+<string>PhotoDrive connects to your Mac mini on your Wi-Fi network to transfer the photos and videos you select.</string>
+
+<!-- Required because LocalNetworkPermissionPrompter browses this Bonjour type. -->
+<key>NSBonjourServices</key>
+<array>
+    <string>_photosink._tcp</string>
+</array>
+
+<!-- Allows development-time HTTP to IP addresses, unqualified hosts and .local hosts.
+     Keep HTTPS enabled for production whenever possible. -->
+<key>NSAppTransportSecurity</key>
+<dict>
+    <key>NSAllowsLocalNetworking</key>
+    <true/>
+</dict>
+
+<!-- PHPickerViewController alone does not require Photos-library authorization.
+     Add this only if you later call PHPhotoLibrary authorization or query PHAsset directly. -->
+<!--
+<key>NSPhotoLibraryUsageDescription</key>
+<string>PhotoDrive accesses your photo library to read metadata for the photos and videos you choose to transfer.</string>
+-->

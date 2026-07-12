@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.photosink</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/YOUR_USER/PhotoSink/.venv/bin/python</string>
+        <string>/Users/YOUR_USER/PhotoSink/photosink_server.py</string>
+    </array>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PHOTOSINK_ROOT</key>
+        <string>/Volumes/PhotoArchive/iPhone Uploads</string>
+        <key>PHOTOSINK_USERNAME</key>
+        <string>photosink</string>
+        <key>PHOTOSINK_PASSWORD</key>
+        <string>REPLACE_WITH_A_LONG_RANDOM_PASSWORD</string>
+        <key>PHOTOSINK_PORT</key>
+        <string>8787</string>
+        <key>PHOTOSINK_BONJOUR_ENABLED</key>
+        <string>1</string>
+        <key>PHOTOSINK_BONJOUR_NAME</key>
+        <string>PhotoSink on Mac mini</string>
+        <!-- Enable only after installing a certificate chain trusted by iPhone:
+        <key>PHOTOSINK_TLS_CERT</key>
+        <string>/Users/YOUR_USER/PhotoSink/tls/server-fullchain.pem</string>
+        <key>PHOTOSINK_TLS_KEY</key>
+        <string>/Users/YOUR_USER/PhotoSink/tls/server-key.pem</string>
+        <key>PHOTOSINK_PUBLIC_HOST</key>
+        <string>photos.example.net</string>
+        -->
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/YOUR_USER/Library/Logs/photosink.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/YOUR_USER/Library/Logs/photosink-error.log</string>
+</dict>
+</plist>
